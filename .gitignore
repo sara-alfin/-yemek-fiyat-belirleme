@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset (özel / paylaşılmıyor)
+dataset/
+Dataset/
+*.xml
+
+# Model ağırlıkları: varsayılan olarak yasakla,
+# sadece GitHub'ın 100MB tekil dosya sınırının altında kalan
+# yolov8s ağırlığına izin ver.
+models/**/*.pt
+!models/yolov8s/best.pt
+# models/yolov8l/best.pt ~227MB olduğu için BU DOSYAYI ASLA
+# `git add -f` ile zorlama — normal push başarısız olur.
+# Paylaşmak istersen Git LFS kullan (bkz. models/README.md).
+
+# Ham eğitim çıktıları (results/ altındaki seçili görseller hariç)
+runs/
+
+# OS / IDE
+.DS_Store
+.idea/
