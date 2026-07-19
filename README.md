@@ -1,19 +1,5 @@
 # SmartMeal-YOLOv8 — Yemeklerin Makine Öğrenmesi Yardımıyla Fiyatlarının Belirlenmesi
 
-**Program Kodu:** 1001
-**Proje No:** 115M001
-
-**Proje Yürütücüsü:** Bürşa KARADUMAN
-
-**Danışman:** Prof. Dr. Orhan KESEMEN
-
-**Bursiyerler:**
-- Seda Nur VİNÇOĞLU
-- Sara ALFİN
-- Bürşa KARADUMAN
-
-
----
 
 ## Önsöz
 
