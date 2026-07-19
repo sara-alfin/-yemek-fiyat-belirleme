@@ -12,7 +12,6 @@
 - Sara ALFİN
 - Bürşa KARADUMAN
 
-*Ocak 2017, Ankara*
 
 ---
 
